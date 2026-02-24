@@ -42,5 +42,5 @@ Data is stored locally using:
 ## 📌 Author
 
 Maelyson Machado Pinheiro  
-Computer Science Graduate  
+Bachelor of Information Systems  
 iOS Developer in progress 🚀
